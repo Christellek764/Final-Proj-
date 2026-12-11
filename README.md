@@ -1,8 +1,3 @@
-# Final project
-Web client 
-*.dll
-temp/
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -68,7 +63,7 @@ temp/
 
         .game-gallery {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
             gap: 16px;
         }
 
@@ -174,19 +169,21 @@ temp/
             </ul>
         </section>
 
-    <h2>Places I’ve Traveled To</h2>
+        <section>
+            <h2>Places I’ve Traveled To</h2>
 
-    <ul>
-        <li>Paris, France</li>
-        <li>United States</li>
-        <li>Armenia</li>
-        <li>Cuba</li>
-        <li>Kuwait</li>
-        <li>Lebanon</li>
-        <li>Dominican Republic</li>
-        <li>Spain</li>
-        <li>Gibraltar</li>
-    </ul>
+            <ul>
+                <li>Paris, France</li>
+                <li>United States</li>
+                <li>Armenia</li>
+                <li>Cuba</li>
+                <li>Kuwait</li>
+                <li>Lebanon</li>
+                <li>Dominican Republic</li>
+                <li>Spain</li>
+                <li>Gibraltar</li>
+            </ul>
+        </section>
 
         <section>
             <h2>My Favourite Movie</h2>
@@ -211,3 +208,5 @@ temp/
             <img src="x-men-poster.jpg" alt="X-Men movie poster" width="260">
         </section>
     </main>
+</body>
+</html>
