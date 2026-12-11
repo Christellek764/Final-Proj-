@@ -114,6 +114,30 @@ temp/
             <img src="soccer.jpg" alt="My soccer photo" width="480">
         </section>
 
+<section>
+    <h2>Games I Play</h2>
+
+    <div class="game-gallery">
+        <figure>
+            <img src="Logo_of_Stardew_Valley.webp"
+                 alt="Stardew Valley poster showing a farm and mountains">
+            <figcaption>Stardew Valley</figcaption>
+        </figure>
+
+        <figure>
+            <img src="Sims4_Rebrand.webp"
+                 alt="The Sims 4 poster showing a group of Sims">
+            <figcaption>The Sims 4</figcaption>
+        </figure>
+
+        <figure>
+            <img src="minecraft_poster.webp"
+                 alt="Minecraft poster showing characters in a blocky landscape">
+            <figcaption>Minecraft</figcaption>
+        </figure>
+    </div>
+</section>
+
         <section>
             <h2>My Education</h2>
             <ul>
