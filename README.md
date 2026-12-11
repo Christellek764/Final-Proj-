@@ -71,6 +71,12 @@ temp/
     gap: 16px;
 }
 
+.game-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+}
+
 .game-gallery figure {
     margin: 0;
     text-align: center;
@@ -88,6 +94,7 @@ temp/
     color: #ffd447;
     font-weight: bold;
 }
+</style>
 
     </style>
 </head>
