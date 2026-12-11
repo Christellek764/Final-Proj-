@@ -173,7 +173,7 @@ temp/
                 <li><strong>LaSalle College</strong> — Computer Science</li>
             </ul>
         </section>
-<section>
+
     <h2>Places I’ve Traveled To</h2>
 
     <ul>
@@ -187,7 +187,6 @@ temp/
         <li>Spain</li>
         <li>Gibraltar</li>
     </ul>
-</section>
 
         <section>
             <h2>My Favourite Movie</h2>
