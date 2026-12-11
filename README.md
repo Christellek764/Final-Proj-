@@ -1,4 +1,4 @@
-# mid-term
+# Final project
 Web client 
 *.dll
 temp/
@@ -65,37 +65,30 @@ temp/
             margin: 16px auto 0;
             border-radius: 8px;
         }
+
         .game-gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 16px;
-}
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 16px;
+        }
 
-.game-gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 16px;
-}
+        .game-gallery figure {
+            margin: 0;
+            text-align: center;
+        }
 
-.game-gallery figure {
-    margin: 0;
-    text-align: center;
-}
+        .game-gallery img {
+            width: 100%;
+            aspect-ratio: 2 / 3;
+            object-fit: cover;
+            margin: 0;
+        }
 
-.game-gallery img {
-    width: 100%;
-    aspect-ratio: 2 / 3;
-    object-fit: cover;
-    margin: 0;
-}
-
-.game-gallery figcaption {
-    margin-top: 8px;
-    color: #ffd447;
-    font-weight: bold;
-}
-</style>
-
+        .game-gallery figcaption {
+            margin-top: 8px;
+            color: #ffd447;
+            font-weight: bold;
+        }
     </style>
 </head>
 
@@ -116,6 +109,7 @@ temp/
         <section>
             <h2>Languages</h2>
             <p>I speak three languages and I’m currently learning Spanish.</p>
+
             <ul>
                 <li>French</li>
                 <li>English</li>
@@ -126,6 +120,7 @@ temp/
 
         <section>
             <h2>My Hobbies</h2>
+
             <ul>
                 <li>Playing soccer</li>
                 <li>Running</li>
@@ -145,32 +140,33 @@ temp/
             <img src="soccer.jpg" alt="My soccer photo" width="480">
         </section>
 
-<section>
-    <h2>Games I Play</h2>
+        <section>
+            <h2>Games I Play</h2>
 
-    <div class="game-gallery">
-        <figure>
-            <img src="Logo_of_Stardew_Valley.webp"
-                 alt="Stardew Valley poster showing a farm and mountains">
-            <figcaption>Stardew Valley</figcaption>
-        </figure>
+            <div class="game-gallery">
+                <figure>
+                    <img src="Logo_of_Stardew_Valley.webp"
+                         alt="A farm and mountains under a starry sky">
+                    <figcaption>Stardew Valley</figcaption>
+                </figure>
 
-        <figure>
-            <img src="Sims4_Rebrand.webp"
-                 alt="The Sims 4 poster showing a group of Sims">
-            <figcaption>The Sims 4</figcaption>
-        </figure>
+                <figure>
+                    <img src="Sims4_Rebrand.webp"
+                         alt="A group of Sims posing together">
+                    <figcaption>The Sims 4</figcaption>
+                </figure>
 
-        <figure>
-            <img src="minecraft_poster.webp"
-                 alt="Minecraft poster showing characters in a blocky landscape">
-            <figcaption>Minecraft</figcaption>
-        </figure>
-    </div>
-</section>
+                <figure>
+                    <img src="minecraft_poster.webp"
+                         alt="Characters and animals in a blocky landscape">
+                    <figcaption>Minecraft</figcaption>
+                </figure>
+            </div>
+        </section>
 
         <section>
             <h2>My Education</h2>
+
             <ul>
                 <li><strong>École Sourp Hagop</strong> — High school</li>
                 <li><strong>Vanier College</strong> — Social Science</li>
@@ -180,6 +176,7 @@ temp/
 
         <section>
             <h2>My Favourite Movie</h2>
+
             <p>
                 <em>X-Men</em> is my favourite movie because I’ve loved superheroes
                 ever since I was a kid. I had fun reading the comics and
@@ -200,5 +197,3 @@ temp/
             <img src="x-men-poster.jpg" alt="X-Men movie poster" width="260">
         </section>
     </main>
-</body>
-</html>
