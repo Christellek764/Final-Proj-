@@ -173,6 +173,21 @@ temp/
                 <li><strong>LaSalle College</strong> — Computer Science</li>
             </ul>
         </section>
+<section>
+    <h2>Places I’ve Traveled To</h2>
+
+    <ul>
+        <li>Paris, France</li>
+        <li>United States</li>
+        <li>Armenia</li>
+        <li>Cuba</li>
+        <li>Kuwait</li>
+        <li>Lebanon</li>
+        <li>Dominican Republic</li>
+        <li>Spain</li>
+        <li>Gibraltar</li>
+    </ul>
+</section>
 
         <section>
             <h2>My Favourite Movie</h2>
