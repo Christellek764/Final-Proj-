@@ -65,6 +65,29 @@ temp/
             margin: 16px auto 0;
             border-radius: 8px;
         }
+        .game-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+}
+
+.game-gallery figure {
+    margin: 0;
+    text-align: center;
+}
+
+.game-gallery img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    margin: 0;
+}
+
+.game-gallery figcaption {
+    margin-top: 8px;
+    color: #ffd447;
+    font-weight: bold;
+}
     </style>
 </head>
 
